@@ -210,8 +210,8 @@ with tab3:
     st.markdown(
         "#### Industrial Six Sigma Translation Matrix:\n\n"
         "* **Defect Definition:** Any diagnostic prediction where logit confidence falls below $LSL = 0.80$.\n"
-        * **Opportunity Definition:** Each microscopic field evaluation in a 30-run sequence.\n"
-        * **Sigma Level Threshold:** $C_{pk} \ge 1.00$ corresponds to a $3.0\sigma$ minimum baseline, while $C_{pk} \ge 1.33$ represents a $4.0\sigma$ capable process."
+        "* **Opportunity Definition:** Each microscopic field evaluation in a 30-run sequence.\n"
+        "* **Sigma Level Threshold:** $C_{pk} \\ge 1.00$ corresponds to a $3.0\\sigma$ minimum baseline, while $C_{pk} \\ge 1.33$ represents a $4.0\\sigma$ capable process."
     )
 
 # ---------------------------------------------------------
